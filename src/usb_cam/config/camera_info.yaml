@@ -1,0 +1,32 @@
+image_width: 640
+image_height: 480
+camera_name: camera1
+camera_matrix:
+  rows: 3
+  cols: 3
+  # [fx, 0, cx]
+  # [0, fy, cy]
+  # [0,  0,  1]
+  data: [585.710383, 0.0, 356.240979,
+         0.0, 586.967092, 232.964844,
+         0.0, 0.0, 1.0]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  # [k1, k2, t1, t2, k3]
+  data: [0.0, 0.0, 0.0, 0.0, 0.0]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  # 단위 행렬 (Identity)
+  data: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+projection_matrix:
+  rows: 3
+  cols: 4
+  # [fx, 0, cx, 0]
+  # [0, fy, cy, 0]
+  # [0,  0,  1, 0]
+  data: [585.710383, 0.0, 356.240979, 0.0,
+         0.0, 586.967092, 232.964844, 0.0,
+         0.0, 0.0, 1.0, 0.0]

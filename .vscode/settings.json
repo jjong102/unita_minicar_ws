@@ -1,0 +1,8 @@
+// settings.json
+{
+  // other settings
+  "urdf-visualizer.packages": {
+      "minicar_description": "src/minicar_description"
+  },
+  // other settings
+}
